@@ -2,5 +2,7 @@ name: First workflow
 on:
   push:
 jobs:
-  build:
-  
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print greeting
