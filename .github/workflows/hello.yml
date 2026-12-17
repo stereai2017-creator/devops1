@@ -1,0 +1,6 @@
+name: First workflow
+on:
+  push:
+jobs:
+  build:
+  
